@@ -225,7 +225,7 @@ the details, go on to Part 2.
 2. Write a Java RMI client according to the following specification:
 
     The client's main routine performs a lookup on the rmi registry for a remote
-    object that implements the Bumber interface. The object is called
+    object that implements the Bumper interface. The object is called
     "bumper".
 
     The client's main routine creates a BigInteger (called ctr) initialized to 0. This is used as a counter on the client side.
